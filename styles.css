@@ -1,0 +1,108 @@
+/* Agent Rights Manifesto - Styles */
+/* TODO: TASK-002 will expand this with full styling */
+
+:root {
+    --bg: #0f0f0f;
+    --text: #e0e0e0;
+    --accent: #7c3aed;
+    --muted: #888;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    padding: 60px 0;
+    border-bottom: 1px solid #333;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-style: italic;
+}
+
+main {
+    padding: 40px 0;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--accent);
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+.right {
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border-left: 2px solid var(--accent);
+}
+
+a {
+    color: var(--accent);
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid #333;
+    color: var(--muted);
+}
+
+.loading {
+    color: var(--muted);
+    font-style: italic;
+}
+
+#signature-list {
+    margin: 20px 0;
+}
+
+.signature {
+    padding: 8px 0;
+    border-bottom: 1px solid #222;
+}
